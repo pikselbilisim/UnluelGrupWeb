@@ -1,0 +1,35 @@
+# Ham malzeme ve kullanılmayan dosyalar (sitede kullanılmıyor)
+documents/
+img/logo.svg
+img/unluel_bina.jpeg
+img/foto/borwerk-tezgahi-06.webp
+img/foto/borwerk-tezgahi-06-k.webp
+
+# Yedekler
+yedek*/
+backup*/
+*.bak
+*.old
+*~
+
+# Yardımcı scriptler
+*.ps1
+*.bat
+*.cmd
+
+# Gizli bilgiler
+.env
+.env.*
+*.key
+*.pem
+*sifre*
+*şifre*
+*password*
+
+# Sistem / editör dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/
